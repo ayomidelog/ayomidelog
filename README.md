@@ -5,7 +5,7 @@
 </h2>
 
 
-_I'm ***Amos Ayomide***, a backend developer and automation engineer focused on building scalable, reliable systems. I specialize in backend scripting, API integrations, web scraping, and task automation using Node.js, Python, and cloud platforms. I create tools and services that streamline workflows and solve real-world problems efficiently._
+_Backend developer and automation engineer focused on building scalable, reliable systems. I create tools and services that streamline workflows and solve real-world problems efficiently._
 
 
 <h3 align='center'><i>Contact</i></h3>
